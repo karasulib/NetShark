@@ -1,4 +1,13 @@
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/window-dark.png">
+    <img src="docs/img/window-light.png" alt="The Hearthscan window after a check: a network score of 45 out of 100, three high risks, and the first one explained: a camera whose video plays without a password." width="100%">
+  </picture>
+</p>
+
+
+<p align="center">
+  
   <b>English</b> | <a href="README.tr.md">Türkçe</a>
 </p>
 
@@ -21,12 +30,7 @@
   <a href="https://github.com/kalachbeg/Hearthscan/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/kalachbeg/Hearthscan?style=for-the-badge&amp;labelColor=1f2328&amp;color=2f4f8f"></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/img/window-dark.png">
-    <img src="docs/img/window-light.png" alt="The Hearthscan window after a check: a network score of 45 out of 100, three high risks, and the first one explained: a camera whose video plays without a password." width="100%">
-  </picture>
-</p>
+
 
 <p align="center">
   <img src="docs/img/terminal.svg" alt="The end of hearthscan scan in a terminal: things good to know, the router with two ports opened to the internet, and the eleven devices on the network." width="100%">
